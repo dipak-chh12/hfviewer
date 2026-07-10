@@ -9,10 +9,14 @@ class Settings(BaseSettings):
 
     # API Keys
     gemini_api_key: Optional[str] = None
+    openrouter_api_key: Optional[str] = None
     hf_token: Optional[str] = None
 
     # Gemini
     gemini_model: str = "gemini-2.0-flash"
+    
+    # OpenRouter
+    openrouter_model: str = "openai/gpt-oss-120b:free"
 
     # Cache
     cache_ttl: int = 3600  # 1 hour
