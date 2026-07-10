@@ -88,7 +88,7 @@ Instructions:
 - Do NOT hallucinate capabilities not supported by the config"""
 
         agent = Agent(
-            f"google-gla:{settings.gemini_model}",
+            f"google:{settings.gemini_model}",
             output_type=AnalysisReport,
             system_prompt="You are an ML expert analyzing transformer model architectures. Provide accurate, technically rigorous analysis based on model configurations.",
         )
@@ -153,7 +153,7 @@ Provide a clear, accurate explanation. Include:
 - Key benefits and trade-offs"""
 
         agent = Agent(
-            f"google-gla:{settings.gemini_model}",
+            f"google:{settings.gemini_model}",
             output_type=str,
             system_prompt="You are an expert ML educator. Provide clear, accurate explanations of ML concepts.",
         )
@@ -193,7 +193,7 @@ async def copilot_respond(
 Answer based on the model configuration provided. Be helpful, accurate, and concise."""
 
         agent = Agent(
-            f"google-gla:{settings.gemini_model}",
+            f"google:{settings.gemini_model}",
             output_type=str,
             system_prompt=f"You are an AI copilot helping users understand HuggingFace model '{repo_id}'. Use the model config as context for all answers. Be technically accurate.",
         )
