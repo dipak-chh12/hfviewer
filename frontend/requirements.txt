@@ -1,0 +1,7 @@
+fastapi
+huggingface-hub
+pydantic>=2.0
+pydantic-settings
+pydantic-ai
+python-dotenv
+httpx

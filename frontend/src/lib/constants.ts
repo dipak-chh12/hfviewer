@@ -1,4 +1,13 @@
-export const API_BASE_URL = process.env.NEXT_PUBLIC_API_URL || "http://localhost:8000"
+const getApiBaseUrl = () => {
+  if (typeof window !== "undefined") {
+    if (!window.location.hostname.includes("localhost")) {
+      return ""
+    }
+  }
+  return process.env.NEXT_PUBLIC_API_URL || "http://localhost:8000"
+}
+
+export const API_BASE_URL = getApiBaseUrl()
 
 export const EXAMPLE_MODELS = [
   { id: "meta-llama/Llama-3.1-8B-Instruct", name: "Llama 3.1 8B", category: "LLM", icon: "🦙" },
