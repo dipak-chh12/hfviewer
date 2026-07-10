@@ -89,7 +89,7 @@ Instructions:
 
         agent = Agent(
             f"google-gla:{settings.gemini_model}",
-            result_type=AnalysisReport,
+            output_type=AnalysisReport,
             system_prompt="You are an ML expert analyzing transformer model architectures. Provide accurate, technically rigorous analysis based on model configurations.",
         )
 
@@ -154,7 +154,7 @@ Provide a clear, accurate explanation. Include:
 
         agent = Agent(
             f"google-gla:{settings.gemini_model}",
-            result_type=str,
+            output_type=str,
             system_prompt="You are an expert ML educator. Provide clear, accurate explanations of ML concepts.",
         )
 
@@ -194,7 +194,7 @@ Answer based on the model configuration provided. Be helpful, accurate, and conc
 
         agent = Agent(
             f"google-gla:{settings.gemini_model}",
-            result_type=str,
+            output_type=str,
             system_prompt=f"You are an AI copilot helping users understand HuggingFace model '{repo_id}'. Use the model config as context for all answers. Be technically accurate.",
         )
 
