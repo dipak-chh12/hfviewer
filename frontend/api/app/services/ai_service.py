@@ -91,6 +91,7 @@ Instructions:
             f"google:{settings.gemini_model}",
             output_type=AnalysisReport,
             system_prompt="You are an ML expert analyzing transformer model architectures. Provide accurate, technically rigorous analysis based on model configurations.",
+            retries=3,
         )
 
         result = await agent.run(prompt)
@@ -156,6 +157,7 @@ Provide a clear, accurate explanation. Include:
             f"google:{settings.gemini_model}",
             output_type=str,
             system_prompt="You are an expert ML educator. Provide clear, accurate explanations of ML concepts.",
+            retries=3,
         )
 
         result = await agent.run(prompt)
@@ -196,6 +198,7 @@ Answer based on the model configuration provided. Be helpful, accurate, and conc
             f"google:{settings.gemini_model}",
             output_type=str,
             system_prompt=f"You are an AI copilot helping users understand HuggingFace model '{repo_id}'. Use the model config as context for all answers. Be technically accurate.",
+            retries=3,
         )
 
         result = await agent.run(prompt)
