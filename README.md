@@ -1,4 +1,4 @@
-# AI Model Explorer
+# HF AI Model Explorer
 
 **AI Model Explorer** is a full-stack web application that transforms Hugging Face model repositories into interactive architecture visualizations. Instead of manually reading complex configuration files, users can visually explore transformer architectures, inspect model configurations, compare models, estimate deployment requirements, and receive LLM-powered technical explanations.
 
